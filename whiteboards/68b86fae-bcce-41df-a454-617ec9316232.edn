@@ -1,0 +1,64 @@
+{:blocks (
+{:block/content "Hello World!!\\"
+:block/format :markdown
+:block/left 
+{:block/uuid #uuid "68b86fae-bcce-41df-a454-617ec9316232"}
+:block/parent 
+{:block/uuid #uuid "68b86fae-bcce-41df-a454-617ec9316232"}
+:block/properties 
+{}
+:block/uuid #uuid "68b8702a-e467-4c41-aa5b-0b49c7a769fb"} 
+{:block/content "resolve_parties"
+:block/format :markdown
+:block/left 
+{:block/uuid #uuid "68b8702a-e467-4c41-aa5b-0b49c7a769fb"}
+:block/parent 
+{:block/uuid #uuid "68b86fae-bcce-41df-a454-617ec9316232"}
+:block/properties 
+{}
+:block/uuid #uuid "68b870be-22a3-4ec4-92b7-4ed423836850"} 
+{:block/created-at 1756917983048
+:block/properties 
+{:ls-type :whiteboard-shape
+:logseq.tldraw.shape 
+{:blockType "B"
+:stroke "yellow"
+:rotation 0
+:collapsed false
+:borderRadius 8
+:index 0
+:scale [1 1]
+:pageId "68b870be-22a3-4ec4-92b7-4ed423836850"
+:scaleLevel "lg"
+:fill "yellow"
+:compact true
+:isAutoResizing true
+:type "logseq-portal"
+:size [224 61.5]
+:strokeType "line"
+:strokeWidth 2
+:opacity 1
+:id "719824d0-88e5-11f0-835d-936a37e09b13"
+:noFill false
+:point [6400 192]
+:parentId "68b86fae-bcce-41df-a454-617ec9316232"
+:collapsedHeight 0
+:nonce 1756917948412}}
+:block/updated-at 1756917983048})
+:pages (
+{:block/uuid #uuid "68b86fae-bcce-41df-a454-617ec9316232"
+:block/properties 
+{:ls-type :whiteboard-page
+:logseq.tldraw.page 
+{:id "68b86fae-bcce-41df-a454-617ec9316232"
+:name "68b86fae-bcce-41df-a454-617ec9316232"
+:bindings 
+{}
+:nonce 1
+:assets []
+:shapes-index ("719824d0-88e5-11f0-835d-936a37e09b13")}}
+:block/updated-at 1756917983048
+:block/created-at 1756917678427
+:block/type "whiteboard"
+:block/name "68b86fae-bcce-41df-a454-617ec9316232"
+:block/original-name "68b86fae-bcce-41df-a454-617ec9316232"})}
